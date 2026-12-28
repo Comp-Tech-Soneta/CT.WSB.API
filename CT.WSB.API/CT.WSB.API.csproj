@@ -10,7 +10,4 @@
 		<ProductVersion>1.0.$([System.DateTime]::UtcNow.ToString(yyMdd.hhmmff))</ProductVersion>
 		<AssemblyVersion>$(SonetaPackageVersion)</AssemblyVersion>
 	</PropertyGroup>
-	<ItemGroup>
-	  <PackageReference Update="Soneta.Products.Modules" Version="2612.0.0" />
-	</ItemGroup>
 </Project>
