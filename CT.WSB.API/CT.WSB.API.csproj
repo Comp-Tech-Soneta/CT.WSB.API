@@ -6,8 +6,12 @@
 		<Version>$(SonetaPackageVersion)</Version>
 		<Copyright>Comp-Tech © $([System.DateTime]::UtcNow.Year) - All rights reserved</Copyright>
 		<InformationalVersion>$(SonetaPackageVersion)</InformationalVersion>
-		<FileVersion>1.0.$([System.DateTime]::UtcNow.ToString(yyMdd.hhmmff))</FileVersion>
-		<ProductVersion>1.0.$([System.DateTime]::UtcNow.ToString(yyMdd.hhmmff))</ProductVersion>
+		<FileVersion>$(SonetaPackageVersion).0</FileVersion>
+		<ProductVersion>$(SonetaPackageVersion)</ProductVersion>
 		<AssemblyVersion>$(SonetaPackageVersion)</AssemblyVersion>
 	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+		<PackageReference Remove="System.ValueTuple" />
+	</ItemGroup>
 </Project>
