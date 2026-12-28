@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<DataForm xmlns="http://www.enova.pl/schema/form.xsd" Priority="100">
+	<Page CaptionHtml="CT/Konfiguracja WSBAPI" DataContext="{new ConfigWSB}">
+		<Field CaptionHtml="Definicja faktury" EditValue="{DefinicjaFaktury}" />
+		<Field CaptionHtml="Definicja faktury terminowej" EditValue="{DefinicjaFakturyTerminowej}" />
+		<Field CaptionHtml="Definicja paragonu" EditValue="{DefinicjaParagonu}" />
+		<Field CaptionHtml="Domyślny magazyn" EditValue="{Magazyn}" />
+		<Field CaptionHtml="Nazwa EwidencjSP" EditValue="{Ewidencja}" />
+		<Field CaptionHtml="Rachunek terminowy (ewidencja środków pieniężnych)" EditValue="{RachunekTerminowy}" />
+		<Field CaptionHtml="Kod kontrahenta do faktur i paragonów" EditValue="{KodKontrahenta}" />
+		<Field CaptionHtml="Kod odbiorcy do faktur i paragonów" EditValue="{KodOdbiorcy}" />
+		<Field CaptionHtml="Symbol drukarki fiskalnej" EditValue="{SymbolDrukarkiFiskalnej}" />
+		<Field CaptionHtml="Domyślny symbol opisu analitycznego" EditValue="{DomyslnySymbolOA}" />
+		<Field CaptionHtml="Domyślny wymiar opisu analitycznego" EditValue="{DomyslnyWymiarOA}" />
+	</Page>
+</DataForm>

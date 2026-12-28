@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Soneta.Sdk">
+	<PropertyGroup>
+		<TargetFramework>$(SonetaTargetFramework)</TargetFramework>
+		<Deterministic>false</Deterministic>
+		<Version>$(SonetaPackageVersion)</Version>
+		<Copyright>Comp-Tech © $([System.DateTime]::UtcNow.Year) - All rights reserved</Copyright>
+		<InformationalVersion>$(SonetaPackageVersion)</InformationalVersion>
+		<FileVersion>1.0.$([System.DateTime]::UtcNow.ToString(yyMdd.hhmmff))</FileVersion>
+		<ProductVersion>1.0.$([System.DateTime]::UtcNow.ToString(yyMdd.hhmmff))</ProductVersion>
+		<AssemblyVersion>$(SonetaPackageVersion)</AssemblyVersion>
+	</PropertyGroup>
+	<ItemGroup>
+	  <PackageReference Update="Soneta.Products.Modules" Version="2612.0.0" />
+	</ItemGroup>
+</Project>
