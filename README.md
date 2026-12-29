@@ -8,14 +8,13 @@ Dodatek API do enova365. Ta kopia jest przygotowywana do weryfikacji zgodności;
 - Soneta.Sdk 1.1.5 (global.json);
 - pakiety Soneta 2612.0.0 i dostęp do odpowiedniego źródła NuGet.
 
-## Kompilacja i testy
+## Kompilacja
 
 ```sh
 dotnet build CT.WSB.API.sln --configuration Release
-dotnet test CT.WSB.API.Tests/CT.WSB.API.Tests.csproj --configuration Release
 ```
 
-Trzy testy NUnit dotyczą opakowywania wyników i błędów; nie są testami HTTP ani integracyjnymi na bazie enova365. Nie zweryfikowano działania dodatku w instalacji 2612.0.0 ani przebiegu usługi weryfikacyjnej. Przed rejestracją należy przygotować odpowiednie testy Soneta.Test i uruchomić je na odizolowanym środowisku testowym.
+Projekt testowy został usunięty. Repozytorium nie zawiera aktualnie testów automatycznych; działanie dodatku w instalacji 2612.0.0 i zgodność z wymaganiami usługi wymagają osobnej weryfikacji.
 
 ## Bezpieczeństwo i publikacja
 
